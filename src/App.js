@@ -16,7 +16,7 @@ const wedding = {
   music: mp3,
   // Replace this with your WhatsApp number, including country code.
   // Example: 919876543210
-  whatsapp: "",
+  whatsapp: "919004015234",
   backgrounds: [
     "/images/slide1.jpg",
     "/images/slide2.jpg",
