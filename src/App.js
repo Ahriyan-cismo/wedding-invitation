@@ -133,7 +133,7 @@ function GlitterIntro({ onOpen }) {
       <div className="intro-content">
         <p className="intro-small">YOU ARE CORDIALLY INVITED TO</p>
 
-        <div className="intro-ornament">✦ ♥ ✦</div>
+        <div className="intro-ornament">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 
         <h1 className="couple-name-line">
           <span className="love-light-name">{wedding.groom}</span>
